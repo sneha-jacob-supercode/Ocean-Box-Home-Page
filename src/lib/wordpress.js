@@ -49,7 +49,7 @@ export async function getBlogPostBySlug(slug) {
   return formatPost(data[0]);
 }
 
-const WP_API = "http://localhost/oceanbox-backend/wp-json/wp/v2";
+const WP_API = process.env.WORDPRESS_API_URL;
 
 export async function getMediaById(id) {
   if (!id) return null;
