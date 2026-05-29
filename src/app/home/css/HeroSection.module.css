@@ -1,0 +1,87 @@
+.hero {
+  position: relative;
+  min-height: 114vh;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.container {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.heroSky {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 65%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.heroContainer {
+  position: absolute;
+  top: 0;
+  right: -2%;
+  width: 62%;
+  z-index: 3;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 5;
+  padding-top: 150px;
+}
+
+.heroContent h1 {
+  font-family: Arial, sans-serif;
+  font-size: 94.81px;
+  line-height: 87%;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.heroContent h1 span {
+  color: #002D8D;
+}
+
+.heroContent p {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #141414;
+  margin-top: 240px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 991px) {
+
+  .hero {
+    min-height: auto;
+    padding-bottom: 120px;
+  }
+
+  .heroContainer {
+    position: relative;
+    width: 100%;
+    right: auto;
+    top: auto;
+    margin-top: 90px;
+  }
+
+  .heroContent h1 {
+    font-size: 52px;
+  }
+
+  .heroContent p {
+    font-size: 18px;
+    margin-top: 120px;
+  }
+
+}

@@ -1,0 +1,114 @@
+.navbar {
+  width: 100%;
+  background: #0038B0;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo {
+  width: 323px;
+  height: auto;
+  display: block;
+}
+
+/* NAV LINKS */
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 88px;
+}
+
+.navLinks a {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.navLinks a:hover {
+  opacity: 0.7;
+}
+
+/* BUTTON */
+
+.contactButton {
+  width: 239px;
+  height: 57px;
+  background: #ffffff;
+  border-radius: 999px;
+  padding-left: 36px;
+  padding-right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.contactButton:hover {
+  transform: translateY(-2px);
+}
+
+.contactButton span {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  color: #141414;
+}
+
+/* ARROW */
+
+.arrowWrap {
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  background: #0038B0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.arrowWrap img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+/* MOBILE */
+
+@media (max-width: 991px) {
+
+  .wrapper {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .logo {
+    width: 260px;
+  }
+
+  .navLinks {
+    gap: 40px;
+  }
+
+}

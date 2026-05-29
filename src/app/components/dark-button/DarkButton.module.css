@@ -1,0 +1,44 @@
+.button {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 204px;
+  height: 51px;
+  padding-left: 24px;
+  padding-right: 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #ffffff;
+  text-decoration: none;
+  color: #141414;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0%;
+  transition: 0.3s ease;
+}
+
+.arrowCircle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #0038B0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.arrowCircle img {
+  width: 5px;
+  height: 9px;
+  align-self: center;
+  object-fit: cover;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}

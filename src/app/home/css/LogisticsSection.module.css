@@ -1,0 +1,106 @@
+.logistics {
+  position: relative;
+  padding-top: 180px;
+  padding-bottom: 140px;
+  min-height: 700px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 120px;
+  padding-right: 120px;
+  position: relative;
+  z-index: 5;
+}
+
+.warehouseOutline {
+  position: absolute;
+  left: 0;
+  top: 40px;
+  width: 65%;
+  z-index: 1;
+  opacity: 0.9;
+}
+
+.wrapper {
+  position: relative;
+  z-index: 5;
+  margin-left: 10%;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 150px;
+}
+
+.heading {
+  align-self: start;
+}
+
+.heading h2 {
+  font-family: Arial, sans-serif;
+  font-size: 56px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  color: #141414;
+}
+
+.heading h2 span {
+  color: #002D8D;
+}
+
+.content {
+  padding-top: 150px;
+}
+
+.content p {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #141414;
+  margin-bottom: 40px;
+  max-width: 500px;
+  font-weight: 400;
+}
+
+@media (max-width: 991px) {
+
+  .logistics {
+    padding-top: 120px;
+    padding-bottom: 100px;
+  }
+
+  .warehouseOutline {
+    width: 120%;
+    top: 120px;
+    opacity: 0.25;
+  }
+
+  .wrapper {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    margin-left: 0;
+  }
+
+  .heading h2 {
+    font-size: 52px;
+  }
+
+  .content {
+    padding-top: 0;
+  }
+
+  .content p {
+    font-size: 18px;
+  }
+
+  .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+}
